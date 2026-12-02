@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#040806">
+<title>INNOVA SPORTING | Tenis y Jeans con estilo urbano</title>
+<meta name="description" content="Catálogo de tenis y jeans INNOVA SPORTING. Elige tu talla y pide por WhatsApp.">
+<meta property="og:title" content="INNOVA SPORTING | Tenis y Jeans">
+<meta property="og:description" content="Tenis y jeans de las mejores marcas. Pide por WhatsApp.">
+<meta property="og:image" content="logoin.png">
+<link rel="icon" href="logoin.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<!-- Pixel de Meta: pega aquí el código del Pixel de la clienta cuando lo tenga -->
+<style>
+:root{--g:#3DFF2E;--g2:#B6FF1A;--g3:#D4FFA8;--g4:#1FBF3A;--g5:#0B5A2A;--k:#040806;--k2:#0A120C;--k3:#101C14;--line:rgba(61,255,46,.25);--txt:#EEF4EF;--mut:#A9B9B0}
+*{-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;scroll-padding-top:116px}
+body{font-family:'Montserrat',system-ui,sans-serif;background:var(--k);color:var(--txt);margin:0;padding-bottom:env(safe-area-inset-bottom);overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-2;background:url(fondo.jpg) center/cover no-repeat,var(--k)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse at 0% 100%,rgba(0,150,80,.28),transparent 55%),radial-gradient(ellipse at 100% 85%,rgba(0,120,70,.22),transparent 50%),linear-gradient(180deg,rgba(4,8,6,.78),rgba(4,8,6,.9))}
+.script{font-family:'Kaushan Script',cursive;font-weight:400;letter-spacing:.01em}
+.neon{color:var(--g);text-shadow:0 0 14px rgba(61,255,46,.55)}
+.ico{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.glass{background:rgba(10,18,12,.72);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font-weight:700;border-radius:999px;padding:.8rem 1.4rem;transition:.25s;cursor:pointer;border:0;font-family:inherit;font-size:.95rem}
+.btn-g{background:linear-gradient(135deg,var(--g),var(--g2));color:#031203;box-shadow:0 0 0 0 rgba(61,255,46,.6)}
+.btn-g:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(61,255,46,.45)}
+.btn-o{background:transparent;color:var(--g);border:1.5px solid var(--g)}
+.btn-o:hover{background:var(--g);color:#031203}
+.btn[disabled]{opacity:.45;pointer-events:none}
+.chip{display:inline-flex;align-items:center;gap:.4rem;padding:.5rem 1rem;border-radius:999px;border:1px solid var(--line);background:rgba(10,18,12,.7);color:var(--txt);font-weight:600;font-size:.85rem;cursor:pointer;transition:.2s;white-space:nowrap;font-family:inherit}
+.chip:hover{border-color:var(--g)}
+.chip.on{background:var(--g);color:#031203;border-color:var(--g);box-shadow:0 0 18px rgba(61,255,46,.4)}
+.sz{min-width:2.6rem;text-align:center;padding:.45rem .6rem;border-radius:12px;border:1px solid var(--line);background:var(--k2);font-weight:700;cursor:pointer;font-family:inherit;color:var(--txt)}
+.sz.on{background:var(--g);color:#031203;border-color:var(--g)}
+input,select,textarea{font-family:inherit;font-size:16px;background:rgba(4,8,6,.8);color:var(--txt);border:1px solid var(--line);border-radius:14px;padding:.75rem .9rem;width:100%;outline:0;transition:.2s}
+input:focus,select:focus,textarea:focus{border-color:var(--g);box-shadow:0 0 0 3px rgba(61,255,46,.18)}
+select option{background:#0A120C}
+label.l{display:block;font-size:.78rem;font-weight:700;color:var(--g3);margin:0 0 .3rem;text-transform:uppercase;letter-spacing:.06em}
+.card{position:relative;overflow:hidden;cursor:pointer;transition:.3s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-6px);border-color:var(--g);box-shadow:0 14px 40px rgba(61,255,46,.18)}
+.card .ph{aspect-ratio:1/1;overflow:hidden;background:var(--k3);position:relative}
+.card img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.card:hover img{transform:scale(1.08)}
+.badge{position:absolute;top:.6rem;left:.6rem;background:rgba(4,8,6,.85);color:var(--g);border:1px solid var(--line);font-size:.68rem;font-weight:800;padding:.25rem .6rem;border-radius:999px;letter-spacing:.06em;text-transform:uppercase}
+.fav{position:absolute;top:.5rem;right:.5rem;width:2.3rem;height:2.3rem;border-radius:50%;background:rgba(4,8,6,.85);border:1px solid var(--line);display:grid;place-items:center;color:#fff;cursor:pointer;z-index:2}
+.fav.on{color:var(--g);background:rgba(61,255,46,.15)}.fav.on .ico{fill:var(--g)}
+.sold{position:absolute;inset:0;background:rgba(4,8,6,.7);display:grid;place-items:center;font-weight:800;letter-spacing:.2em;color:#fff;font-size:.9rem}
+.dot{width:.9rem;height:.9rem;border-radius:50%;border:1.5px solid rgba(255,255,255,.55);display:inline-block}
+.rev{opacity:0;transform:translateY(24px);transition:.7s}.rev.in{opacity:1;transform:none}
+.mq{display:flex;gap:2.5rem;white-space:nowrap;animation:mq 28s linear infinite;width:max-content}
+@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(61,255,46,.6)}100%{box-shadow:0 0 0 22px rgba(61,255,46,0)}}
+.wafab{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:40;width:3.6rem;height:3.6rem;border-radius:50%;background:var(--g);color:#031203;display:grid;place-items:center;animation:pulse 2s infinite}
+.modal{position:fixed;inset:0;z-index:60;display:none;align-items:center;justify-content:center;padding:1rem;background:rgba(0,0,0,.82);backdrop-filter:blur(6px)}
+.modal.open{display:flex}
+.sheet{width:100%;max-width:980px;max-height:92vh;overflow:auto;-webkit-overflow-scrolling:touch;background:linear-gradient(160deg,#0A120C,#020403);border:1.5px solid var(--g);border-radius:26px;box-shadow:0 0 60px rgba(61,255,46,.25);animation:up .35s ease}
+@keyframes up{from{opacity:0;transform:translateY(40px) scale(.97)}}
+@media(max-width:640px){.modal{align-items:flex-end;padding:0}.sheet{border-radius:26px 26px 0 0;max-height:94vh;padding-bottom:env(safe-area-inset-bottom)}}
+.hscroll{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:.8rem;-webkit-overflow-scrolling:touch}
+.hscroll>*{scroll-snap-align:start;flex:0 0 min(72vw,260px)}
+.noscroll::-webkit-scrollbar{display:none}.noscroll{scrollbar-width:none}
+table{border-collapse:collapse;width:100%}th,td{padding:.6rem .8rem;text-align:center;border-bottom:1px solid var(--line);font-size:.9rem}th{color:var(--g);font-weight:800}
+.toast{position:fixed;left:50%;bottom:6rem;transform:translateX(-50%);background:var(--g);color:#031203;padding:.8rem 1.3rem;border-radius:999px;font-weight:700;z-index:80;display:none;max-width:90vw;text-align:center}
+
+#pdfDoc{display:none}
+@media print{
+@page{size:A4;margin:9mm}
+body>*:not(#pdfDoc):not(svg){display:none!important}
+body::before,body::after{display:none!important}
+html,body{background:#040806!important;-webkit-print-color-adjust:exact;print-color-adjust:exact;overflow:visible!important}
+#pdfDoc{display:block!important;color:#EEF4EF;font-family:'Montserrat',sans-serif}
+#pdfDoc .pc{min-height:270mm;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px;break-after:page}
+#pdfDoc .pc img{width:60mm}
+#pdfDoc .pc h1{font-family:'Kaushan Script',cursive;font-size:52px;color:#3DFF2E;margin:0;font-weight:400}
+#pdfDoc .pl{break-before:page}
+#pdfDoc .pl:first-of-type{break-before:auto}
+#pdfDoc h2{font-family:'Kaushan Script',cursive;font-size:34px;color:#3DFF2E;margin:0 0 8px;font-weight:400;border-bottom:2px solid #3DFF2E}
+#pdfDoc .pg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+#pdfDoc .pi{break-inside:avoid;border:1px solid rgba(61,255,46,.45);border-radius:10px;overflow:hidden;background:#0A120C}
+#pdfDoc .pi img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+#pdfDoc .pt{padding:6px 8px;font-size:9.5px;line-height:1.45}
+#pdfDoc .pt b{font-size:11px;color:#D4FFA8}
+#pdfDoc .pt strong{color:#3DFF2E;font-size:12px}
+}
+
+h1.script,h2.script{background:linear-gradient(180deg,#fff 8%,#b9c3c6 55%,#f2f6f7);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 2px 0 rgba(0,0,0,.6))}
+h1.script .neon,h2.script .neon{-webkit-text-fill-color:var(--g);background:none}
+#logoH{height:88px;transition:height .25s}
+@media(max-width:639px){header.sc #logoH{height:60px}}
+</style>
+</head>
+<body>
+<!-- Íconos SVG -->
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></symbol>
+<symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></symbol>
+<symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></symbol>
+<symbol id="i-crown" viewBox="0 0 24 24"><path d="m2 4 3 12h14l3-12-6 7-4-7-4 7zM5 20h14"/></symbol>
+<symbol id="i-ruler" viewBox="0 0 24 24"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.4 2.4 0 0 1 0-3.4l2.6-2.6a2.4 2.4 0 0 1 3.4 0ZM14.5 12.5l2-2M11.5 9.5l2-2M8.5 6.5l2-2M17.5 15.5l2-2"/></symbol>
+<symbol id="i-flame" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.4-.5-2-1-3-1-2.1-.2-4 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.2.4-2.3 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21l1.2-6.9-5-4.9 6.9-1z"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></symbol>
+<symbol id="i-cam" viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></symbol>
+<symbol id="i-shoe" viewBox="0 0 24 24"><path d="M2 16v-4l5-1 3-4 3 2c2 1.2 5 1.700 8 3.200V16zM2 20h20M10 10l1.500 1.500M13 11.500l1.500 1.500"/></symbol>
+<symbol id="i-jeans" viewBox="0 0 24 24"><path d="M7 3h10l1.500 18h-4.500L12 10l-2 11H5.500zM7 7h10M12 7v3"/></symbol>
+<symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4zM3 6h18M16 10a4 4 0 0 1-8 0"/></symbol>
+<symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></symbol>
+<symbol id="i-wa" viewBox="0 0 24 24"><path d="M20.500 3.500A11 11 0 0 0 3.200 17.300L2 22l4.800-1.200A11 11 0 1 0 20.500 3.500Z"/><path d="M8.500 8.500c0 3.500 3.500 7 7 7l1.500-1.500-2-1-1 .8c-1-.4-2-1.400-2.400-2.400l.8-1-1-2z"/></symbol>
+<symbol id="i-sparkles" viewBox="0 0 24 24"><path d="m12 3 1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9zM19 16v4M17 18h4"/></symbol>
+<symbol id="i-dl" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+</defs></svg>
+
+<!-- Banner de campaña (Meta Ads) -->
+<div id="camp" class="hidden text-center text-sm font-bold py-2 px-3" style="background:var(--g);color:#031203"></div>
+
+<header class="sticky top-0 z-50" style="background:rgba(4,8,6,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)">
+  <div class="max-w-7xl mx-auto flex items-center justify-between px-4 py-2">
+    <a href="#inicio" class="flex items-center gap-2"><img src="logoin.png" onerror="this.onerror=null;this.src='logoin.jpg'" alt="INNOVA SPORTING" id="logoH" class="w-auto rounded-lg"><span class="script text-2xl neon hidden sm:block">Innova Sporting</span></a>
+    <nav id="nav" class="hidden md:flex items-center gap-6 text-sm font-bold">
+      <a href="#drops" class="hover:text-[var(--g)]">Selección</a><a href="#catalogo" class="hover:text-[var(--g)]">Catálogo</a><a href="#tallas" class="hover:text-[var(--g)]">Guía de tallas</a><a href="#estilo" class="hover:text-[var(--g)]">Clientes</a><a href="#club" class="hover:text-[var(--g)]">Club VIP</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <a class="btn btn-g !py-2 !px-4 text-sm" data-wa="Hola INNOVA SPORTING 👋 quiero información"><svg class="ico"><use href="#i-wa"/></svg><span class="hidden sm:inline">WhatsApp</span></a>
+      <button class="md:hidden btn btn-o !p-2" id="burger" aria-label="Menú"><svg class="ico"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+  <div id="mnav" class="hidden md:hidden px-4 pb-4 grid grid-cols-2 gap-2 text-sm font-bold">
+    <a class="chip" href="#drops">Selección</a><a class="chip" href="#catalogo">Catálogo</a><a class="chip" href="#tallas">Guía de tallas</a><a class="chip" href="#estilo">Clientes</a><a class="chip col-span-2 justify-center" href="#club">Club VIP y asesoría</a>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section id="inicio" class="relative px-4 pt-10 pb-8 md:pt-16">
+  <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-8 items-center">
+    <div class="rev">
+      <span class="chip on mb-4"><svg class="ico"><use href="#i-flame"/></svg> Tenis &amp; Jeans · Estilo urbano</span>
+      <h1 class="script text-5xl sm:text-6xl lg:text-7xl leading-[1.05] mb-4">Pisa fuerte, <span class="neon">viste real</span></h1>
+      <p class="text-lg mb-6" style="color:var(--mut)">Las mejores marcas en tenis y jeans, con asesoría de estilo por WhatsApp. Elige tu talla, arma tu outfit y recíbelo sin vueltas.</p>
+      <div class="flex flex-wrap gap-3 mb-6">
+        <a href="#catalogo" class="btn btn-g">Ver catálogo <svg class="ico"><use href="#i-arrow"/></svg></a>
+        <a href="#club" class="btn btn-o"><svg class="ico"><use href="#i-crown"/></svg> Entrar al Club VIP</a>
+        <button class="btn btn-o" data-pdf><svg class="ico"><use href="#i-dl"/></svg> Catálogo en PDF</button>
+      </div>
+      <div class="grid grid-cols-4 gap-2 max-w-md" id="quick"></div>
+    </div>
+    <div class="rev relative grid place-items-center">
+      <div class="absolute w-72 h-72 rounded-full blur-3xl" style="background:rgba(61,255,46,.25)"></div>
+      <img src="logoin.png" onerror="this.onerror=null;this.src='logoin.jpg'" alt="Logo INNOVA SPORTING" class="relative w-64 md:w-80 rounded-3xl drop-shadow-[0_0_30px_rgba(61,255,46,.5)]">
+    </div>
+  </div>
+  <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-3 mt-10 rev">
+    <div class="glass p-4 flex gap-3 items-center"><svg class="ico neon" style="width:2rem;height:2rem"><use href="#i-wa"/></svg><div><b>Atención inmediata</b><br><small style="color:var(--mut)">Pide por WhatsApp</small></div></div>
+    <div class="glass p-4 flex gap-3 items-center"><svg class="ico neon" style="width:2rem;height:2rem"><use href="#i-ruler"/></svg><div><b>Guía de tallas</b><br><small style="color:var(--mut)">Sin dudas de horma</small></div></div>
+    <div class="glass p-4 flex gap-3 items-center"><svg class="ico neon" style="width:2rem;height:2rem"><use href="#i-sparkles"/></svg><div><b>Completa el outfit</b><br><small style="color:var(--mut)">Combinaciones listas</small></div></div>
+    <div class="glass p-4 flex gap-3 items-center"><svg class="ico neon" style="width:2rem;height:2rem"><use href="#i-gift"/></svg><div><b>Beneficios</b><br><small style="color:var(--mut)">Comparte y gana</small></div></div>
+  </div>
+</section>
+
+<!-- Ticker -->
+<div class="overflow-hidden py-3 my-4" style="background:var(--g);color:#031203;transform:rotate(-1deg)">
+  <div class="mq font-extrabold uppercase tracking-widest text-sm" id="mq"></div>
+</div>
+
+<!-- DROPS -->
+<section id="drops" class="px-4 py-10">
+  <div class="max-w-7xl mx-auto">
+    <div class="flex flex-wrap items-end justify-between gap-3 mb-5">
+      <div><h2 class="script text-4xl md:text-5xl">Selección de la <span class="neon">semana</span></h2><p style="color:var(--mut)">Los favoritos del momento. Reenvía el enlace a tu parche.</p></div>
+      <button class="btn btn-o" id="shareDrop"><svg class="ico"><use href="#i-share"/></svg> Reenviar selección</button>
+    </div>
+    <div class="hscroll noscroll" id="dropRow"></div>
+  </div>
+</section>
+
+<!-- CATALOGO -->
+<section id="catalogo" class="px-4 py-10">
+  <div class="max-w-7xl mx-auto">
+    <h2 class="script text-4xl md:text-5xl mb-1">Catálogo <span class="neon">INNOVA</span></h2>
+    <p class="mb-5" style="color:var(--mut)">Filtra al instante, toca la tarjeta y pide tu par o tu jean por WhatsApp.</p>
+    <div class="flex gap-2 overflow-x-auto noscroll pb-2" id="tabs"></div>
+    <div class="glass p-4 mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-6 items-end">
+      <div class="lg:col-span-2 relative"><label class="l" for="q">Buscar</label><input id="q" type="search" placeholder="Marca, referencia, estilo…"></div>
+      <div><label class="l" for="fm">Marca</label><select id="fm"></select></div>
+      <div><label class="l" for="fc">Color</label><select id="fc"></select></div>
+      <div><label class="l" for="ft">Talla</label><select id="ft"></select></div>
+      <div id="priceBox" class="hidden"><label class="l" for="fp">Precio hasta</label><select id="fp"></select></div>
+      <div class="flex items-center gap-2 pb-2"><input type="checkbox" id="fa" class="!w-5 !h-5 !p-0" checked><label for="fa" class="font-bold text-sm">Solo disponibles</label></div>
+      <div class="flex items-center gap-2 pb-2"><input type="checkbox" id="ff" class="!w-5 !h-5 !p-0"><label for="ff" class="font-bold text-sm">Mis favoritos</label></div>
+      <button class="btn btn-o !py-2 text-sm" id="clear">Limpiar filtros</button>
+    </div>
+    <div class="flex justify-between items-center my-4"><span id="count" class="font-bold" style="color:var(--g3)"></span><button class="btn btn-g !py-2 text-sm" data-pdf><svg class="ico"><use href="#i-dl"/></svg> Catálogo en PDF</button></div>
+    <div id="grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-5"></div>
+    <div id="empty" class="hidden glass p-8 text-center mt-4"><p class="mb-3 font-bold">No encontramos ese estilo aún 👀</p><a class="btn btn-g" data-wa="Hola INNOVA SPORTING, estoy buscando un modelo que no vi en el catálogo:">Pídelo por WhatsApp</a></div>
+  </div>
+</section>
+
+<!-- TALLAS -->
+<section id="tallas" class="px-4 py-10">
+  <div class="max-w-4xl mx-auto glass p-5 md:p-8">
+    <h2 class="script text-4xl md:text-5xl mb-1">Guía de <span class="neon">tallas</span></h2>
+    <p class="mb-4" style="color:var(--mut)">Mide tu pie o tu cintura y encuentra tu talla. Medidas aproximadas; si estás entre dos, escríbenos y te asesoramos.</p>
+    <div class="flex gap-2 mb-4 flex-wrap"><button class="chip on" data-g="tm"><svg class="ico"><use href="#i-shoe"/></svg> Tenis</button><button class="chip" data-g="jh"><svg class="ico"><use href="#i-jeans"/></svg> Jeans hombre</button><button class="chip" data-g="jm"><svg class="ico"><use href="#i-jeans"/></svg> Jeans mujer</button></div>
+    <div class="overflow-x-auto"><table id="gt"></table></div>
+    <div class="grid sm:grid-cols-2 gap-3 mt-5 text-sm">
+      <div class="p-4 rounded-2xl" style="background:var(--k3)"><b class="neon">Tenis:</b> apoya el talón en una pared, marca la punta del dedo más largo y mide en cm hasta la pared. Si tu horma es ancha, sube media talla.</div>
+      <div class="p-4 rounded-2xl" style="background:var(--k3)"><b class="neon">Jeans:</b> mide la cintura sobre el ombligo y la cadera en la parte más ancha. Los cortes skinny ajustan más, los straight son rectos.</div>
+    </div>
+    <a class="btn btn-g mt-5" data-wa="Hola INNOVA SPORTING, necesito ayuda con mi talla 📏">Que me ayuden con mi talla <svg class="ico"><use href="#i-wa"/></svg></a>
+  </div>
+</section>
+
+<!-- CLIENTES CON ESTILO -->
+<section id="estilo" class="px-4 py-10">
+  <div class="max-w-7xl mx-auto">
+    <h2 class="script text-4xl md:text-5xl mb-1">Clientes con <span class="neon">estilo</span></h2>
+    <p class="mb-5" style="color:var(--mut)">Gente real, parche real. Envíanos tu foto con tu compra y sal en esta vitrina.</p>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-3" id="clientes"></div>
+  </div>
+</section>
+
+<!-- BENEFICIOS + FORMULARIOS -->
+<section id="club" class="px-4 py-10">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="script text-4xl md:text-5xl text-center mb-1">Únete al <span class="neon">parche</span></h2>
+    <p class="text-center mb-6" style="color:var(--mut)">Elige cómo quieres que te acompañemos. Tus datos llegan directo a nuestro WhatsApp.</p>
+    <div class="grid md:grid-cols-4 gap-3 mb-6" id="tabsF"></div>
+    <div class="glass p-5 md:p-8 max-w-3xl mx-auto"><div id="ftitle" class="mb-4"></div><form id="form" novalidate class="grid gap-4 sm:grid-cols-2"></form></div>
+  </div>
+</section>
+</main>
+
+<footer class="px-4 py-10 text-center" style="border-top:1px solid var(--line);background:rgba(4,8,6,.85)">
+  <img src="logoin.png" onerror="this.onerror=null;this.src='logoin.jpg'" alt="INNOVA SPORTING" class="h-16 mx-auto mb-3 rounded-xl">
+  <p class="script text-2xl neon mb-2">Innova Sporting</p>
+  <p style="color:var(--mut)" class="mb-4">Tenis y jeans con actitud · Envíos a todo el país</p>
+  <a class="btn btn-g" data-wa="Hola INNOVA SPORTING 👋"><svg class="ico"><use href="#i-wa"/></svg> +57 304 630 6309</a>
+  <p class="text-xs mt-6" style="color:var(--mut)">© <span id="yr"></span> INNOVA SPORTING. Todos los derechos reservados.</p>
+</footer>
+
+<a class="wafab" data-wa="Hola INNOVA SPORTING 👋 quiero información" aria-label="WhatsApp"><svg class="ico" style="width:1.8rem;height:1.8rem"><use href="#i-wa"/></svg></a>
+<button id="favBar" class="btn btn-g hidden" style="position:fixed;left:max(1rem,env(safe-area-inset-left));bottom:max(1rem,env(safe-area-inset-bottom));z-index:40"><svg class="ico"><use href="#i-heart"/></svg> Pedir mis <span id="favN"></span> favoritos</button>
+<div class="toast" id="toast"></div>
+
+<div id="pdfDoc"></div>
+<!-- MODAL PRODUCTO -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Detalle del producto"><div class="sheet" id="sheet"></div></div>
+
+<script>
+/* ===== CONFIGURACIÓN (editable) ===== */
+const WA="573046306309";
+const FOTOS="";                    // carpeta de las fotos, ej: "fotos/" (vacío = misma carpeta del index)
+const AGOTADOS=[];                 // referencias agotadas, ej: ["TH-REE-4657"]
+const PRECIOS={};                  // precios opcionales, ej: {"TH-REE-4657":189900}. Si está vacío se oculta el filtro de precio
+const DROPS=["TH-REE-4657", "TH-VAN-1488", "TM-ADI-2654", "TM-ADI-7252", "JH-CAL-2169", "JH-CAL-6155", "JM-CAL-1916", "JM-AME-5040"];             // Selección de la semana (referencias)
+const CLIENTES=[];                 // ej: [{img:"cliente1.jpg",nombre:"Sofi",ig:"@sofi",ref:"TM-ADI-2654"}]
+const DATA=[{"l": "TENIS HOMBRE", "m": "Reebok", "r": "TH-REE-4657", "c": "Negro", "t": [38, 42, 43], "d": "Urban Classic Reebok color negro. Tenis casuales de corte bajo en cuero sintético de alta resistencia y plantilla acolchada.", "f": "1.jpg"}, {"l": "TENIS HOMBRE", "m": "Vans", "r": "TH-VAN-1488", "c": "Café", "t": [39, 42, 44], "d": "Running Air Vans color café. Tenis deportivos ultraligeros con suela de espuma reactiva y malla transpirable.", "f": "2.jpg"}, {"l": "TENIS HOMBRE", "m": "New Balance", "r": "TH-NEW-7873", "c": "Azul Rey", "t": [40, 41, 42], "d": "Retro 90s New Balance color azul rey. Diseño retro inspirado en los años 90 con amortiguación visible y acabados premium.", "f": "3.jpg"}, {"l": "TENIS HOMBRE", "m": "Vans", "r": "TH-VAN-5552", "c": "Azul Oscuro", "t": [38, 39, 40], "d": "Court Pro Vans color azul oscuro. Calzado estilo tenis clásico con suela vulcanizada antideslizante y detalles en contraste.", "f": "4.jpg"}, {"l": "TENIS HOMBRE", "m": "Adidas", "r": "TH-ADI-6635", "c": "Rojo", "t": [38, 39, 40, 41, 43], "d": "Court Pro Adidas color rojo. Calzado estilo tenis clásico con suela vulcanizada antideslizante y detalles en contraste.", "f": "5.jpg"}, {"l": "TENIS HOMBRE", "m": "Reebok", "r": "TH-REE-6925", "c": "Azul Rey", "t": [38, 39, 40, 42, 43], "d": "Retro 90s Reebok color azul rey. Diseño retro inspirado en los años 90 con amortiguación visible y acabados premium.", "f": "6.jpg"}, {"l": "TENIS MUJER", "m": "Adidas", "r": "TM-ADI-2654", "c": "Beige", "t": [35, 37, 38, 40], "d": "Urban Classic Adidas color beige. Tenis casuales de corte bajo en cuero sintético de alta resistencia y plantilla acolchada.", "f": "7.jpg"}, {"l": "JEANS HOMBRE", "m": "Calvin Klein", "r": "JH-CAL-2169", "c": "Azul Claro", "t": [28, 30, 34, 36, 38], "d": "Skinny High-Rise Calvin Klein color azul claro. Jean tiro alto de silueta ceñida que estiliza la figura, con acabado suavizado.", "f": "8.jpg"}, {"l": "JEANS MUJER", "m": "Calvin Klein", "r": "JM-CAL-1916", "c": "Beige", "t": [6, 10, 12], "d": "Skinny High-Rise Calvin Klein color beige. Jean tiro alto de silueta ceñida que estiliza la figura, con acabado suavizado.", "f": "9.jpg"}, {"l": "JEANS HOMBRE", "m": "Calvin Klein", "r": "JH-CAL-6155", "c": "Blanco", "t": [34, 36, 38], "d": "Vintage Wash Calvin Klein color blanco. Jean con proceso de desgaste artesanal, botón metálico y tejido denim de 12 onzas.", "f": "10.jpg"}, {"l": "JEANS MUJER", "m": "American Eagle", "r": "JM-AME-5040", "c": "Azul Oscuro", "t": [8, 10, 12, 14, 16], "d": "Straight Classic American Eagle color azul oscuro. Jean de corte recto tradicional con cinco bolsillos, costuras reforzadas y lavado medio.", "f": "11.jpg"}, {"l": "JEANS MUJER", "m": "Calvin Klein", "r": "JM-CAL-9348", "c": "Azul Claro", "t": [6, 12, 14, 16], "d": "Straight Classic Calvin Klein color azul claro. Jean de corte recto tradicional con cinco bolsillos, costuras reforzadas y lavado medio.", "f": "12.jpg"}, {"l": "TENIS MUJER", "m": "Adidas", "r": "TM-ADI-7252", "c": "Rojo", "t": [35, 37, 38, 39, 40], "d": "Trail Runner Adidas color rojo. Tenis de alto rendimiento con agarre multidireccional ideal para terrenos exigentes.", "f": "13.jpg"}, {"l": "TENIS HOMBRE", "m": "Reebok", "r": "TH-REE-2827", "c": "Azul Rey", "t": [38, 39, 41, 44], "d": "Court Pro Reebok color azul rey. Calzado estilo tenis clásico con suela vulcanizada antideslizante y detalles en contraste.", "f": "14.jpg"}, {"l": "JEANS HOMBRE", "m": "Tommy Hilfiger", "r": "JH-TOM-2743", "c": "Azul Rey", "t": [28, 30, 32, 34, 36], "d": "Vintage Wash Tommy Hilfiger color azul rey. Jean con proceso de desgaste artesanal, botón metálico y tejido denim de 12 onzas.", "f": "15.jpg"}, {"l": "TENIS MUJER", "m": "Nike", "r": "TM-NIK-6310", "c": "Azul Rey", "t": [35, 36, 37, 40], "d": "Retro 90s Nike color azul rey. Diseño retro inspirado en los años 90 con amortiguación visible y acabados premium.", "f": "16.jpg"}, {"l": "TENIS MUJER", "m": "New Balance", "r": "TM-NEW-2290", "c": "Negro", "t": [35, 38, 40], "d": "Retro 90s New Balance color negro. Diseño retro inspirado en los años 90 con amortiguación visible y acabados premium.", "f": "17.jpg"}, {"l": "TENIS MUJER", "m": "Skechers", "r": "TM-SKE-3705", "c": "Azul Oscuro", "t": [35, 38, 39, 40], "d": "Retro 90s Skechers color azul oscuro. Diseño retro inspirado en los años 90 con amortiguación visible y acabados premium.", "f": "18.jpg"}, {"l": "TENIS MUJER", "m": "Vans", "r": "TM-VAN-8177", "c": "Beige", "t": [35, 36, 37, 38, 39], "d": "Court Pro Vans color beige. Calzado estilo tenis clásico con suela vulcanizada antideslizante y detalles en contraste.", "f": "19.jpg"}, {"l": "JEANS HOMBRE", "m": "Calvin Klein", "r": "JH-CAL-4608", "c": "Negro", "t": [28, 30, 38], "d": "Vintage Wash Calvin Klein color negro. Jean con proceso de desgaste artesanal, botón metálico y tejido denim de 12 onzas.", "f": "20.jpg"}, {"l": "TENIS HOMBRE", "m": "Converse", "r": "TH-CON-9423", "c": "Negro", "t": [40, 41, 43], "d": "Running Air Converse color negro. Tenis deportivos ultraligeros con suela de espuma reactiva y malla transpirable.", "f": "21.jpg"}, {"l": "TENIS MUJER", "m": "Puma", "r": "TM-PUM-8744", "c": "Azul Rey", "t": [36, 38, 40], "d": "Retro 90s Puma color azul rey. Diseño retro inspirado en los años 90 con amortiguación visible y acabados premium.", "f": "22.jpg"}, {"l": "TENIS HOMBRE", "m": "Vans", "r": "TH-VAN-7939", "c": "Blanco", "t": [38, 41, 42, 43], "d": "Court Pro Vans color blanco. Calzado estilo tenis clásico con suela vulcanizada antideslizante y detalles en contraste.", "f": "23.jpg"}, {"l": "TENIS HOMBRE", "m": "Converse", "r": "TH-CON-5073", "c": "Rojo", "t": [39, 41, 42], "d": "Running Air Converse color rojo. Tenis deportivos ultraligeros con suela de espuma reactiva y malla transpirable.", "f": "24.jpg"}, {"l": "TENIS MUJER", "m": "Puma", "r": "TM-PUM-8579", "c": "Rojo", "t": [35, 38, 40], "d": "Court Pro Puma color rojo. Calzado estilo tenis clásico con suela vulcanizada antideslizante y detalles en contraste.", "f": "25.jpg"}, {"l": "TENIS HOMBRE", "m": "Nike", "r": "TH-NIK-4872", "c": "Azul Rey", "t": [41, 43, 44], "d": "Running Air Nike color azul rey. Tenis deportivos ultraligeros con suela de espuma reactiva y malla transpirable.", "f": "26.jpg"}, {"l": "TENIS MUJER", "m": "Nike", "r": "TM-NIK-7209", "c": "Rojo", "t": [37, 38, 40], "d": "Urban Classic Nike color rojo. Tenis casuales de corte bajo en cuero sintético de alta resistencia y plantilla acolchada.", "f": "27.jpg"}, {"l": "JEANS HOMBRE", "m": "Studio F", "r": "JH-STU-4111", "c": "Rojo", "t": [28, 30, 32, 36], "d": "Straight Classic Studio F color rojo. Jean de corte recto tradicional con cinco bolsillos, costuras reforzadas y lavado medio.", "f": "28.jpg"}, {"l": "JEANS HOMBRE", "m": "Levi's", "r": "JH-LEV-8811", "c": "Negro", "t": [28, 30, 32, 34, 36], "d": "Vintage Wash Levi's color negro. Jean con proceso de desgaste artesanal, botón metálico y tejido denim de 12 onzas.", "f": "29.jpg"}, {"l": "TENIS MUJER", "m": "Adidas", "r": "TM-ADI-7615", "c": "Blanco", "t": [35, 36, 39], "d": "Urban Classic Adidas color blanco. Tenis casuales de corte bajo en cuero sintético de alta resistencia y plantilla acolchada.", "f": "30.jpg"}, {"l": "TENIS HOMBRE", "m": "Converse", "r": "TH-CON-4346", "c": "Rojo", "t": [39, 40, 42, 43, 44], "d": "Court Pro Converse color rojo. Calzado estilo tenis clásico con suela vulcanizada antideslizante y detalles en contraste.", "f": "31.jpg"}, {"l": "TENIS MUJER", "m": "Skechers", "r": "TM-SKE-2188", "c": "Beige", "t": [35, 38, 39], "d": "Court Pro Skechers color beige. Calzado estilo tenis clásico con suela vulcanizada antideslizante y detalles en contraste.", "f": "32.jpg"}, {"l": "TENIS HOMBRE", "m": "New Balance", "r": "TH-NEW-5345", "c": "Azul Rey", "t": [38, 39, 40], "d": "Retro 90s New Balance color azul rey. Diseño retro inspirado en los años 90 con amortiguación visible y acabados premium.", "f": "33.jpg"}, {"l": "JEANS HOMBRE", "m": "Tommy Hilfiger", "r": "JH-TOM-9900", "c": "Beige", "t": [28, 30, 32, 36, 38], "d": "Relaxed Tapered Tommy Hilfiger color beige. Jean holgado en cadera con bota ligeramente estrecha, ideal para uso diario casual.", "f": "34.jpg"}, {"l": "TENIS HOMBRE", "m": "Reebok", "r": "TH-REE-2753", "c": "Azul Oscuro", "t": [39, 40, 41, 42, 44], "d": "Running Air Reebok color azul oscuro. Tenis deportivos ultraligeros con suela de espuma reactiva y malla transpirable.", "f": "35.jpg"}, {"l": "TENIS MUJER", "m": "New Balance", "r": "TM-NEW-9280", "c": "Azul Claro", "t": [35, 37, 39, 40], "d": "Court Pro New Balance color azul claro. Calzado estilo tenis clásico con suela vulcanizada antideslizante y detalles en contraste.", "f": "36.jpg"}, {"l": "JEANS MUJER", "m": "Levi's", "r": "JM-LEV-6464", "c": "Beige", "t": [8, 10, 16], "d": "Slim Fit Stretch Levi's color beige. Jean de corte ajustado confeccionado en denim elástico de algodón suave para mayor comodidad.", "f": "37.jpg"}, {"l": "JEANS MUJER", "m": "Mango", "r": "JM-MAN-1158", "c": "Azul Rey", "t": [6, 8, 16], "d": "Vintage Wash Mango color azul rey. Jean con proceso de desgaste artesanal, botón metálico y tejido denim de 12 onzas.", "f": "38.jpg"}, {"l": "JEANS HOMBRE", "m": "Tommy Hilfiger", "r": "JH-TOM-3088", "c": "Café", "t": [28, 32, 38], "d": "Relaxed Tapered Tommy Hilfiger color café. Jean holgado en cadera con bota ligeramente estrecha, ideal para uso diario casual.", "f": "39.jpg"}, {"l": "JEANS HOMBRE", "m": "Calvin Klein", "r": "JH-CAL-6794", "c": "Gris", "t": [28, 30, 32, 34, 36], "d": "Slim Fit Stretch Calvin Klein color gris. Jean de corte ajustado confeccionado en denim elástico de algodón suave para mayor comodidad.", "f": "40.jpg"}, {"l": "TENIS MUJER", "m": "Nike", "r": "TM-NIK-6442", "c": "Rojo", "t": [35, 36, 37, 40], "d": "Urban Classic Nike color rojo. Tenis casuales de corte bajo en cuero sintético de alta resistencia y plantilla acolchada.", "f": "41.jpg"}, {"l": "TENIS HOMBRE", "m": "Nike", "r": "TH-NIK-4644", "c": "Rojo", "t": [40, 41, 44], "d": "Trail Runner Nike color rojo. Tenis de alto rendimiento con agarre multidireccional ideal para terrenos exigentes.", "f": "42.jpg"}, {"l": "JEANS HOMBRE", "m": "Calvin Klein", "r": "JH-CAL-4164", "c": "Gris", "t": [28, 30, 32, 38], "d": "Slim Fit Stretch Calvin Klein color gris. Jean de corte ajustado confeccionado en denim elástico de algodón suave para mayor comodidad.", "f": "43.jpg"}, {"l": "JEANS HOMBRE", "m": "Mango", "r": "JH-MAN-6425", "c": "Azul Rey", "t": [28, 30, 32], "d": "Vintage Wash Mango color azul rey. Jean con proceso de desgaste artesanal, botón metálico y tejido denim de 12 onzas.", "f": "44.jpg"}, {"l": "JEANS HOMBRE", "m": "Diesel", "r": "JH-DIE-8119", "c": "Negro", "t": [32, 34, 36, 38], "d": "Vintage Wash Diesel color negro. Jean con proceso de desgaste artesanal, botón metálico y tejido denim de 12 onzas.", "f": "45.jpg"}, {"l": "TENIS HOMBRE", "m": "New Balance", "r": "TH-NEW-1727", "c": "Rojo", "t": [38, 39, 41, 42, 44], "d": "Court Pro New Balance color rojo. Calzado estilo tenis clásico con suela vulcanizada antideslizante y detalles en contraste.", "f": "46.jpg"}, {"l": "JEANS MUJER", "m": "Zara", "r": "JM-ZAR-6143", "c": "Blanco", "t": [6, 8, 10, 12, 14], "d": "Vintage Wash Zara color blanco. Jean con proceso de desgaste artesanal, botón metálico y tejido denim de 12 onzas.", "f": "47.jpg"}, {"l": "JEANS HOMBRE", "m": "American Eagle", "r": "JH-AME-3085", "c": "Rojo", "t": [30, 34, 38], "d": "Vintage Wash American Eagle color rojo. Jean con proceso de desgaste artesanal, botón metálico y tejido denim de 12 onzas.", "f": "48.jpg"}, {"l": "JEANS HOMBRE", "m": "Levi's", "r": "JH-LEV-5700", "c": "Rojo", "t": [32, 34, 36], "d": "Skinny High-Rise Levi's color rojo. Jean tiro alto de silueta ceñida que estiliza la figura, con acabado suavizado.", "f": "49.jpg"}, {"l": "JEANS MUJER", "m": "Studio F", "r": "JM-STU-9375", "c": "Verde Oliva", "t": [6, 8, 14, 16], "d": "Straight Classic Studio F color verde oliva. Jean de corte recto tradicional con cinco bolsillos, costuras reforzadas y lavado medio.", "f": "50.jpg"}, {"l": "JEANS HOMBRE", "m": "Calvin Klein", "r": "JH-CAL-4680", "c": "Blanco", "t": [28, 30, 36], "d": "Skinny High-Rise Calvin Klein color blanco. Jean tiro alto de silueta ceñida que estiliza la figura, con acabado suavizado.", "f": "51.jpg"}, {"l": "TENIS MUJER", "m": "Adidas", "r": "TM-ADI-7790", "c": "Verde Oliva", "t": [36, 37, 38, 39, 40], "d": "Trail Runner Adidas color verde oliva. Tenis de alto rendimiento con agarre multidireccional ideal para terrenos exigentes.", "f": "52.jpg"}, {"l": "TENIS MUJER", "m": "Nike", "r": "TM-NIK-7965", "c": "Azul Oscuro", "t": [36, 38, 39], "d": "Running Air Nike color azul oscuro. Tenis deportivos ultraligeros con suela de espuma reactiva y malla transpirable.", "f": "53.jpg"}, {"l": "TENIS HOMBRE", "m": "New Balance", "r": "TH-NEW-8478", "c": "Azul Rey", "t": [41, 42, 44], "d": "Running Air New Balance color azul rey. Tenis deportivos ultraligeros con suela de espuma reactiva y malla transpirable.", "f": "54.jpg"}, {"l": "JEANS HOMBRE", "m": "Mango", "r": "JH-MAN-8305", "c": "Verde Oliva", "t": [34, 36, 38], "d": "Vintage Wash Mango color verde oliva. Jean con proceso de desgaste artesanal, botón metálico y tejido denim de 12 onzas.", "f": "55.jpg"}, {"l": "JEANS HOMBRE", "m": "American Eagle", "r": "JH-AME-8939", "c": "Gris", "t": [28, 30, 32, 34, 38], "d": "Vintage Wash American Eagle color gris. Jean con proceso de desgaste artesanal, botón metálico y tejido denim de 12 onzas.", "f": "56.jpg"}, {"l": "TENIS MUJER", "m": "Converse", "r": "TM-CON-9849", "c": "Beige", "t": [36, 39, 40], "d": "Court Pro Converse color beige. Calzado estilo tenis clásico con suela vulcanizada antideslizante y detalles en contraste.", "f": "57.jpg"}, {"l": "JEANS MUJER", "m": "Calvin Klein", "r": "JM-CAL-7797", "c": "Azul Oscuro", "t": [8, 10, 12, 14], "d": "Slim Fit Stretch Calvin Klein color azul oscuro. Jean de corte ajustado confeccionado en denim elástico de algodón suave para mayor comodidad.", "f": "58.jpg"}, {"l": "TENIS HOMBRE", "m": "Vans", "r": "TH-VAN-1320", "c": "Gris", "t": [38, 39, 40, 41, 44], "d": "Trail Runner Vans color gris. Tenis de alto rendimiento con agarre multidireccional ideal para terrenos exigentes.", "f": "59.jpg"}, {"l": "JEANS MUJER", "m": "Calvin Klein", "r": "JM-CAL-4595", "c": "Rojo", "t": [6, 8, 12, 16], "d": "Relaxed Tapered Calvin Klein color rojo. Jean holgado en cadera con bota ligeramente estrecha, ideal para uso diario casual.", "f": "60.jpg"}];
+/* ===================================== */
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const ic=(n,c="")=>`<svg class="ico ${c}"><use href="#i-${n}"/></svg>`;
+const PH="data:image/svg+xml,"+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400"><rect width="400" height="400" fill="#101C14"/><text x="200" y="210" font-size="34" font-weight="800" fill="#3DFF2E" text-anchor="middle" font-family="sans-serif">INNOVA</text></svg>');
+const COL={"Negro":"#111","Café":"#6b4423","Azul Rey":"#1d4ed8","Azul Oscuro":"#1e2a5a","Rojo":"#dc2626","Beige":"#d9c7a3","Azul Claro":"#8ec5ff","Blanco":"#f5f5f5","Gris":"#8b8b8b","Verde Oliva":"#6b7a2f"};
+const LN={"TENIS HOMBRE":["Tenis hombre","shoe","th"],"TENIS MUJER":["Tenis mujer","shoe","tm"],"JEANS HOMBRE":["Jeans hombre","jeans","jh"],"JEANS MUJER":["Jeans mujer","jeans","jm"]};
+const P=DATA.map((x,i)=>({...x,i,n:x.d.split(" color ")[0],s:x.d.split(". ").slice(1).join(". ")||x.d,pr:PRECIOS[x.r]||null,out:AGOTADOS.includes(x.r)}));
+const fmt=n=>"$"+n.toLocaleString("es-CO");
+const qs=new URLSearchParams(location.search);
+const SRC=(qs.get("utm_source")||qs.get("src")||"").toLowerCase(),CAMP=qs.get("utm_campaign")||"";
+let st={l:"",q:"",m:"",c:"",t:"",p:"",a:true,f:false},favs=[];
+try{favs=JSON.parse(localStorage.getItem("is_favs")||"[]")}catch(e){}
+const saveFavs=()=>{try{localStorage.setItem("is_favs",JSON.stringify(favs))}catch(e){}};
+const track=(e,d={})=>{try{window.fbq&&fbq("trackCustom",e,d);window.gtag&&gtag("event",e,d)}catch(x){}};
+const toast=m=>{const t=$("#toast");t.textContent=m;t.style.display="block";clearTimeout(toast.h);toast.h=setTimeout(()=>t.style.display="none",3200)};
+const origen=()=>[SRC&&`Origen: ${SRC}`,CAMP&&`Campaña: ${CAMP}`].filter(Boolean).join(" · ");
+function openWA(msg,evt){const o=origen();window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg+(o?`\n\n(${o})`:""))}`,"_blank","noopener");track(evt||"WhatsAppClick",{m:msg.slice(0,60)})}
+document.addEventListener("click",e=>{const a=e.target.closest("[data-wa]");if(a){e.preventDefault();openWA(a.dataset.wa)}});
+const imgTag=(p,c="")=>`<img src="${FOTOS}${p.f}" alt="${p.n} ${p.c}" loading="lazy" class="${c}" onerror="this.onerror=null;this.src='${PH}'">`;
+
+/* ---- Campaña ---- */
+if(SRC||CAMP){const n={instagram:"Instagram",ig:"Instagram",facebook:"Facebook",fb:"Facebook",meta:"Meta"}[SRC]||"";const b=$("#camp");b.textContent=`👋 ¡Bienvenid@${n?" desde "+n:""}! Elige tu estilo y te asesoramos por WhatsApp.`;b.classList.remove("hidden")}
+$("#yr").textContent=new Date().getFullYear();
+$("#burger").onclick=()=>$("#mnav").classList.toggle("hidden");
+$$("#mnav a").forEach(a=>a.onclick=()=>$("#mnav").classList.add("hidden"));
+
+/* ---- Ticker ---- */
+const marcas=[...new Set(P.map(p=>p.m))].sort();
+$("#mq").innerHTML=[...marcas,...marcas].map(m=>`<span>★ ${m}</span>`).join("")+[...marcas,...marcas].map(m=>`<span>★ ${m}</span>`).join("");
+
+/* ---- Accesos rápidos hero ---- */
+$("#quick").innerHTML=Object.entries(LN).map(([k,v])=>`<button class="glass p-3 grid place-items-center gap-1 text-xs font-bold" data-quick="${k}">${ic(v[1],"neon")}${v[0].replace(" ","<br>")}</button>`).join("");
+$$("[data-quick]").forEach(b=>b.onclick=()=>{st.l=b.dataset.quick;sync();location.hash="catalogo"});
+
+/* ---- Filtros ---- */
+const opt=(sel,arr,all)=>{$(sel).innerHTML=`<option value="">${all}</option>`+arr.map(v=>`<option>${v}</option>`).join("")};
+opt("#fm",marcas,"Todas");opt("#fc",[...new Set(P.map(p=>p.c))].sort(),"Todos");
+const allT=[...new Set(P.flatMap(p=>p.t))].sort((a,b)=>a-b);opt("#ft",allT,"Todas");
+const prices=P.filter(p=>p.pr).map(p=>p.pr);
+if(prices.length){$("#priceBox").classList.remove("hidden");const mx=Math.max(...prices);$("#fp").innerHTML=`<option value="">Cualquiera</option>`+[0.25,.5,.75,1].map(f=>{const v=Math.ceil(mx*f/10000)*10000;return`<option value="${v}">${fmt(v)}</option>`}).join("")}
+const bind=(id,k,ev="input")=>$(id).addEventListener(ev,e=>{st[k]=e.target.type==="checkbox"?e.target.checked:e.target.value;render()});
+bind("#q","q");bind("#fm","m","change");bind("#fc","c","change");bind("#ft","t","change");bind("#fp","p","change");bind("#fa","a","change");bind("#ff","f","change");
+$("#clear").onclick=()=>{st={l:"",q:"",m:"",c:"",t:"",p:"",a:true,f:false};sync()};
+function sync(){$("#q").value=st.q;$("#fm").value=st.m;$("#fc").value=st.c;$("#ft").value=st.t;$("#fp").value=st.p;$("#fa").checked=st.a;$("#ff").checked=st.f;render()}
+function tabs(){$("#tabs").innerHTML=[["","Todo","bag"],...Object.entries(LN).map(([k,v])=>[k,v[0],v[1]])].map(([k,l,i])=>`<button class="chip ${st.l===k?"on":""}" data-l="${k}">${ic(i)}${l}</button>`).join("");$$("[data-l]").forEach(b=>b.onclick=()=>{st.l=b.dataset.l;render()})}
+
+/* ---- Tarjetas ---- */
+function card(p){const fv=favs.includes(p.r);return`<article class="glass card" data-i="${p.i}"><div class="ph">${imgTag(p)}<span class="badge">${p.m}</span><button class="fav ${fv?"on":""}" data-f="${p.r}" aria-label="Favorito">${ic("heart")}</button>${p.out?'<div class="sold">AGOTADO</div>':""}</div><div class="p-3 md:p-4 flex flex-col gap-2 grow"><h3 class="font-extrabold leading-tight text-sm md:text-base">${p.n}</h3><div class="flex items-center gap-2 text-xs" style="color:var(--mut)"><span class="dot" style="background:${COL[p.c]||"#444"}"></span>${p.c}<span class="ml-auto">${LN[p.l][0]}</span></div><div class="flex flex-wrap gap-1">${p.t.map(t=>`<span class="text-[11px] font-bold px-2 py-0.5 rounded-full" style="background:var(--k3);color:var(--g3)">${t}</span>`).join("")}</div>${p.pr?`<b class="neon">${fmt(p.pr)}</b>`:""}<span class="mt-auto text-sm font-bold neon flex items-center gap-1">Ver detalle ${ic("arrow")}</span></div></article>`}
+function filt(){const q=st.q.toLowerCase().trim();return P.filter(p=>(!st.l||p.l===st.l)&&(!st.m||p.m===st.m)&&(!st.c||p.c===st.c)&&(!st.t||p.t.includes(+st.t))&&(!st.p||(p.pr&&p.pr<=+st.p))&&(!st.a||!p.out)&&(!st.f||favs.includes(p.r))&&(!q||(p.n+p.m+p.r+p.c+p.d).toLowerCase().includes(q)))}
+function render(){tabs();const r=filt();$("#grid").innerHTML=r.map(card).join("");$("#count").textContent=`${r.length} ${r.length===1?"referencia":"referencias"}`;$("#empty").classList.toggle("hidden",r.length>0);bindCards($("#grid"));favUI()}
+function bindCards(root){root.querySelectorAll(".card").forEach(c=>c.onclick=e=>{const f=e.target.closest(".fav");if(f){e.stopPropagation();toggleFav(f.dataset.f);return}openM(P[c.dataset.i])})}
+function toggleFav(r){favs=favs.includes(r)?favs.filter(x=>x!==r):[...favs,r];saveFavs();$$(`[data-f="${r}"]`).forEach(b=>b.classList.toggle("on",favs.includes(r)));favUI()}
+function favUI(){$("#favBar").classList.toggle("hidden",!favs.length);$("#favN").textContent=favs.length}
+$("#favBar").onclick=()=>openWA("Hola INNOVA SPORTING 👋 me encantaron estos modelos:\n"+favs.map(r=>{const p=P.find(x=>x.r===r);return`• ${p.n} (${p.c}) Ref: ${r}`}).join("\n")+"\n¿Me confirmas tallas disponibles?","FavoritosWA");
+
+/* ---- Drops ---- */
+$("#dropRow").innerHTML=DROPS.map(r=>P.find(p=>p.r===r)).filter(Boolean).map(card).join("");bindCards($("#dropRow"));
+const base=location.origin+location.pathname;
+async function share(t,u){try{if(navigator.share){await navigator.share({title:"INNOVA SPORTING",text:t,url:u});return}}catch(e){return}window.open(`https://wa.me/?text=${encodeURIComponent(t+" "+u)}`,"_blank","noopener")}
+$("#shareDrop").onclick=()=>{share("🔥 Mira la selección de la semana en INNOVA SPORTING",base+"#drops");track("ShareDrop")};
+
+/* ---- Modal ---- */
+let cur=null,selT="";
+function outfit(p){const g=p.l.endsWith("HOMBRE")?"HOMBRE":"MUJER",tg=p.l.startsWith("TENIS")?"JEANS ":"TENIS ";const pool=P.filter(x=>x.l===tg+g&&!x.out&&x.c!==p.c);return(pool.length?pool:P.filter(x=>x.l===tg+g)).slice((p.i*3)%Math.max(1,pool.length-2||1)).slice(0,3)}
+function openM(p){cur=p;selT=p.t.length===1?p.t[0]:"";const fv=favs.includes(p.r),o=outfit(p),L=LN[p.l];
+$("#sheet").innerHTML=`<div class="grid md:grid-cols-2"><div class="relative">${imgTag(p,"w-full h-full object-cover md:rounded-l-[24px] max-h-[48vh] md:max-h-none")}<span class="badge">${p.m}</span>${p.out?'<div class="sold">AGOTADO</div>':""}</div>
+<div class="p-5 md:p-7 flex flex-col gap-4"><div class="flex justify-between gap-3"><div><span class="chip on !py-1 !text-xs mb-2">${ic(L[1])}${L[0]}</span><h3 class="script text-3xl md:text-4xl leading-tight">${p.n}</h3><p class="text-xs mt-1" style="color:var(--mut)">Ref: <b style="color:var(--g3)">${p.r}</b></p></div><button class="btn btn-o !p-2 h-10 w-10 shrink-0" id="mx" aria-label="Cerrar">${ic("x")}</button></div>
+${p.pr?`<b class="text-2xl neon">${fmt(p.pr)}</b>`:""}
+<p style="color:var(--txt)">${p.s}</p>
+<div class="flex items-center gap-2"><span class="dot" style="width:1.4rem;height:1.4rem;background:${COL[p.c]||"#444"}"></span><b>${p.c}</b></div>
+<div><label class="l">Elige tu talla ${selT?"":'<span class="neon">*</span>'}</label><div class="flex flex-wrap gap-2" id="szs">${p.t.map(t=>`<button class="sz ${t==selT?"on":""}" data-t="${t}">${t}</button>`).join("")}</div><a href="#tallas" id="gl" class="text-xs underline neon inline-flex items-center gap-1 mt-2">${ic("ruler")} ¿Dudas con tu talla? Mira la guía</a></div>
+<div class="flex flex-col gap-2 mt-auto"><button class="btn btn-g w-full" id="mwa" ${p.out?"disabled":""}>${ic("wa")} ${p.l.startsWith("TENIS")?"Pedir este par":"Pedir este look"} por WhatsApp</button>
+<div class="grid grid-cols-2 gap-2"><button class="btn btn-o !text-sm" id="mfv">${ic("heart")} ${fv?"Quitar favorito":"Favorito"}</button><button class="btn btn-o !text-sm" id="msh">${ic("share")} Compartir</button></div></div></div></div>
+<div class="p-5 md:p-7 pt-0 md:pt-2"><h4 class="script text-3xl mb-3">Completa el <span class="neon">outfit</span></h4><p class="text-sm mb-3" style="color:var(--mut)">${p.l.startsWith("TENIS")?"Combínalos con un jean y una camiseta oversize o un jogger para un look callejero completo.":"Llévalo con unos tenis limpios y una camiseta básica o una chaqueta para elevar tu look."}</p><div class="grid grid-cols-3 gap-3">${o.map(x=>`<button class="text-left glass overflow-hidden" data-o="${x.i}"><div class="aspect-square">${imgTag(x,"w-full h-full object-cover")}</div><div class="p-2 text-xs font-bold leading-tight">${x.n}<br><span class="neon">${x.c}</span></div></button>`).join("")}</div></div>`;
+$("#modal").classList.add("open");document.body.style.overflow="hidden";$("#sheet").scrollTop=0;history.replaceState(null,"","#p="+p.r);track("ViewContent",{ref:p.r});
+$("#mx").onclick=closeM;$("#gl").onclick=()=>{closeM();};
+$$("#szs .sz").forEach(b=>b.onclick=()=>{selT=b.dataset.t;$$("#szs .sz").forEach(x=>x.classList.toggle("on",x===b))});
+$("#mfv").onclick=e=>{toggleFav(p.r);e.currentTarget.innerHTML=`${ic("heart")} ${favs.includes(p.r)?"Quitar favorito":"Favorito"}`};
+$("#msh").onclick=()=>share(`Mira estos ${p.n} (${p.c}) en INNOVA SPORTING 👟`,base+"#p="+p.r);
+$("#mwa").onclick=()=>{if(!selT){toast("Elige tu talla primero 👆");$("#szs").scrollIntoView({block:"center",behavior:"smooth"});return}openWA(`Hola INNOVA SPORTING 👋 quiero ${p.l.startsWith("TENIS")?"este par":"este jean"}:\n\n*${p.n}*\nReferencia: ${p.r}\nColor: ${p.c}\nTalla: ${selT}\n\n¿Está disponible?`,"PedirProducto")};
+$$("[data-o]").forEach(b=>b.onclick=()=>openM(P[b.dataset.o]))}
+function closeM(){$("#modal").classList.remove("open");document.body.style.overflow="";history.replaceState(null,"",location.pathname+location.search)}
+$("#modal").onclick=e=>{if(e.target.id==="modal")closeM()};document.addEventListener("keydown",e=>{if(e.key==="Escape")closeM()});
+
+/* ---- Guía de tallas ---- */
+const G={tm:{h:["EU","Largo del pie (cm)"],r:[[35,22.5],[36,23.2],[37,23.8],[38,24.5],[39,25.1],[40,25.7],[41,26.4],[42,27],[43,27.7],[44,28.3]]},
+jh:{h:["Talla","Cintura (cm)","Cadera (cm)"],r:[[28,71,89],[30,76,94],[32,81,99],[34,86,104],[36,91,109],[38,96,114]]},
+jm:{h:["Talla","Cintura (cm)","Cadera (cm)"],r:[[6,69,91],[8,71,94],[10,74,97],[12,77,100],[14,81,104],[16,85,108]]}};
+function gt(k){$("#gt").innerHTML=`<tr>${G[k].h.map(h=>`<th>${h}</th>`).join("")}</tr>`+G[k].r.map(r=>`<tr>${r.map((c,i)=>`<td ${i?"":'class="font-extrabold neon"'}>${c}</td>`).join("")}</tr>`).join("");$$("[data-g]").forEach(b=>b.classList.toggle("on",b.dataset.g===k))}
+$$("[data-g]").forEach(b=>b.onclick=()=>gt(b.dataset.g));gt("tm");
+
+/* ---- Clientes con estilo ---- */
+$("#clientes").innerHTML=(CLIENTES.length?CLIENTES.map(c=>`<div class="glass overflow-hidden"><img src="${c.img}" alt="${c.nombre}" class="w-full aspect-square object-cover" loading="lazy"><div class="p-3 text-sm"><b>${c.nombre}</b> <span class="neon">${c.ig||""}</span><br><span style="color:var(--mut)">${c.ref||""}</span></div></div>`).join(""):"")+
+(CLIENTES.length>=4?"":Array.from({length:4-CLIENTES.length},(_,i)=>`<button class="glass aspect-square grid place-items-center text-center p-4 hover:border-[var(--g)] transition" data-go="estilo"><div>${ic("cam","neon")}<p class="font-bold mt-2 text-sm">${i?"Tu foto aquí":"Sé el primero"}</p><p class="text-xs" style="color:var(--mut)">Envía tu foto y sal en la vitrina</p></div></button>`).join(""));
+
+/* ---- Formularios ---- */
+const sel=(a)=>a;const FS={
+vip:{ic:"crown",t:"Club VIP",d:"Avisos anticipados de tallas y referencias nuevas, y atención prioritaria.",b:"Quiero ser VIP",ev:"LeadVIP",tag:"CLUB VIP",f:[
+["nombre","Nombre completo","text",0,1],["tel","WhatsApp","tel",0,1],["ciudad","Ciudad","text",0,1],["edad","Rango de edad","select",["14-17","18-22","23-26","27-30","31+"],1],
+["gusto","¿Qué te interesa?","checks",["Tenis hombre","Tenis mujer","Jeans hombre","Jeans mujer"],1,1],["tt","Talla de tenis","text"],["tj","Talla de jean","text"],["marcas","Marcas favoritas","text",0,0,1],["cumple","Mes de cumpleaños","select",["Enero","Febrero","Marzo","Abril","Mayo","Junio","Julio","Agosto","Septiembre","Octubre","Noviembre","Diciembre"]],
+["ok","Acepto recibir avisos de lanzamientos y ofertas por WhatsApp","check",0,1,1]]},
+ref:{ic:"gift",t:"Comparte y desbloquea",d:"Comparte el catálogo con tus amigos y desbloquea un beneficio.",b:"Reclamar mi beneficio",ev:"LeadReferido",tag:"COMPARTE Y DESBLOQUEA",f:[
+["nombre","Tu nombre","text",0,1],["tel","Tu WhatsApp","tel",0,1],["donde","¿Dónde compartiste el catálogo?","select",["Grupo de WhatsApp","Estado de WhatsApp","Instagram","Facebook","A amigos directamente"],1],["cuantos","¿A cuántas personas?","select",["1 a 3","4 a 10","Más de 10"],1],
+["amigos","Nombre o WhatsApp de tus amigos interesados (opcional)","textarea",0,0,1],["ben","Beneficio que prefieres","select",["Envío sin costo","Descuento en mi siguiente par","Prioridad en lanzamientos"],1,1]],share:1},
+ase:{ic:"sparkles",t:"Asesoría de estilo",d:"Cuéntanos qué buscas y te armamos opciones a tu medida.",b:"Quiero mi asesoría",ev:"LeadAsesoria",tag:"ASESORÍA DE ESTILO",f:[
+["nombre","Nombre","text",0,1],["tel","WhatsApp","tel",0,1],["busca","¿Qué buscas?","select",["Tenis","Jeans","Outfit completo (tenis + jean)","Un regalo"],1],["para","¿Para quién es?","select",["Para mí","Para mi pareja","Para un amigo/a","Para mi familia"],1],
+["ocasion","¿Para qué ocasión?","select",["Diario / universidad","Salir de rumba","Deporte / running","Regalo especial"]],["talla","Talla (si la sabes)","text"],["color","Colores o estilos que te gustan","text",0,0,1],["pres","Presupuesto aproximado","select",["Hasta $150.000","$150.000 a $250.000","$250.000 a $400.000","Más de $400.000"]],
+["como","¿Cómo nos conociste?","select",["Instagram","Facebook","Anuncio en redes","Un amigo","Otro"]]]},
+cli:{ic:"cam",t:"Clientes con estilo",d:"Muéstranos cómo luces tu compra y sal en nuestra vitrina.",b:"Enviar mi historia",ev:"LeadUGC",tag:"CLIENTE CON ESTILO",f:[
+["nombre","Tu nombre","text",0,1],["tel","Tu WhatsApp","tel",0,1],["ig","Tu usuario de Instagram (para etiquetarte)","text"],["ref","Referencia o nombre de lo que compraste","text",0,1],
+["ok","Autorizo a INNOVA SPORTING a publicar mi foto (te la pediremos por WhatsApp)","check",0,1,1]]}};
+let fk="vip";
+$("#tabsF").innerHTML=Object.entries(FS).map(([k,v])=>`<button class="glass p-4 text-left transition" data-fk="${k}">${ic(v.ic,"neon")}<b class="block mt-1">${v.t}</b><small style="color:var(--mut)">${v.d}</small></button>`).join("");
+$$("[data-fk]").forEach(b=>b.onclick=()=>{fk=b.dataset.fk;form()});
+function form(){const F=FS[fk];$$("[data-fk]").forEach(b=>b.style.borderColor=b.dataset.fk===fk?"var(--g)":"");
+$("#ftitle").innerHTML=`<h3 class="script text-3xl md:text-4xl">${F.t}</h3><p style="color:var(--mut)">${F.d}</p>`;
+$("#form").innerHTML=F.f.map(([n,l,t,o,r,w])=>{const req=r?' <span class="neon">*</span>':"";const cls=w?"sm:col-span-2":"";
+if(t==="select")return`<div class="${cls}"><label class="l" for="f_${n}">${l}${req}</label><select id="f_${n}" name="${n}" ${r?"required":""}><option value="">Selecciona…</option>${o.map(v=>`<option>${v}</option>`).join("")}</select></div>`;
+if(t==="textarea")return`<div class="${cls}"><label class="l" for="f_${n}">${l}</label><textarea id="f_${n}" name="${n}" rows="3"></textarea></div>`;
+if(t==="checks")return`<div class="${cls}"><label class="l">${l}${req}</label><div class="flex flex-wrap gap-2">${o.map(v=>`<label class="chip"><input type="checkbox" name="${n}" value="${v}" class="!w-4 !h-4 !p-0">${v}</label>`).join("")}</div></div>`;
+if(t==="check")return`<label class="${cls} flex gap-3 items-start text-sm"><input type="checkbox" name="${n}" class="!w-5 !h-5 !p-0 mt-0.5" ${r?"required":""}><span>${l}${req}</span></label>`;
+return`<div class="${cls}"><label class="l" for="f_${n}">${l}${req}</label><input id="f_${n}" name="${n}" type="${t}" ${t==="tel"?'inputmode="tel" placeholder="300 123 4567"':""} ${r?"required":""} autocomplete="${n==="nombre"?"name":t==="tel"?"tel":"off"}"></div>`}).join("")+
+`<div class="sm:col-span-2 grid gap-3"><button class="btn btn-g w-full" type="submit">${ic("wa")} ${F.b}</button>${F.share?`<button type="button" class="btn btn-o w-full" id="shareCat">${ic("share")} Compartir el catálogo ahora</button>`:""}<p class="text-xs text-center" style="color:var(--mut)">Al enviar se abrirá WhatsApp con tu información lista para INNOVA SPORTING.</p></div>`;
+const sc=$("#shareCat");if(sc)sc.onclick=()=>share("Mira el catálogo de INNOVA SPORTING 🔥 tenis y jeans",base)}
+$("#form").addEventListener("submit",e=>{e.preventDefault();const F=FS[fk],fd=new FormData(e.target);let ok=true,lines=[`*${F.tag} · INNOVA SPORTING*`];
+$$("#form input,#form select,#form textarea").forEach(x=>x.style.borderColor="");
+F.f.forEach(([n,l,t,o,r])=>{let v;if(t==="checks")v=fd.getAll(n).join(", ");else if(t==="check")v=fd.get(n)?"Sí":"";else v=(fd.get(n)||"").trim();
+if(n==="tel"&&v&&v.replace(/\D/g,"").length<10){ok=false;e.target.elements[n].style.borderColor="#ff4d4d"}
+if(r&&!v){ok=false;const el=e.target.elements[n];if(el&&el.style)el.style.borderColor="#ff4d4d"}
+if(v&&t!=="check")lines.push(`• ${l.replace(/\s*\(.*\)/,"")}: ${v}`)});
+if(!ok){toast("Revisa los campos marcados (WhatsApp con 10 dígitos) ✋");return}
+const o=origen();if(o)lines.push(`• ${o}`);
+try{window.fbq&&fbq("track","Lead")}catch(x){}
+openWA(lines.join("\n"),F.ev);toast("¡Listo! Abriendo WhatsApp 💚");e.target.reset()});
+$$("[data-go]").forEach(b=>b.onclick=()=>{fk="cli";form();$("#club").scrollIntoView({behavior:"smooth"})});
+
+addEventListener("scroll",()=>$("header").classList.toggle("sc",scrollY>60),{passive:true});
+/* ---- Arranque ---- */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.1});$$(".rev").forEach(x=>io.observe(x));
+const cat=qs.get("cat");if(cat){const k=Object.keys(LN).find(k=>LN[k][2]===cat.toLowerCase()||k.toLowerCase().replace(" ","-")===cat.toLowerCase());if(k)st.l=k}
+form();sync();
+const hp=location.hash.match(/^#p=(.+)$/);if(hp){const p=P.find(x=>x.r===decodeURIComponent(hp[1]));if(p)openM(p)}
+</script>
+</body>
+</html>
