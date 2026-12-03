@@ -400,6 +400,17 @@ try{window.fbq&&fbq("track","Lead")}catch(x){}
 openWA(lines.join("\n"),F.ev);toast("¡Listo! Abriendo WhatsApp 💚");e.target.reset()});
 $$("[data-go]").forEach(b=>b.onclick=()=>{fk="cli";form();$("#club").scrollIntoView({behavior:"smooth"})});
 
+/* ---- Catálogo en PDF ---- */
+async function pdf(){toast("Preparando el catálogo… ⏳");
+const cover=`<section class="pc"><img src="logoin.png" alt="INNOVA SPORTING" onerror="this.onerror=null;this.src='logoin.jpg'"><h1>Innova Sporting</h1><p style="font-size:16px;margin:0">Catálogo de tenis y jeans</p><p style="font-size:18px;font-weight:800;color:#3DFF2E;margin:6px 0">WhatsApp +57 304 630 6309</p><p style="font-size:12px;color:#A9B9B0;margin:0">Pide con la referencia y tu talla. Disponibilidad sujeta a inventario.</p></section>`;
+const sec=Object.entries(LN).map(([k,v])=>{const it=P.filter(p=>p.l===k&&!p.out);return it.length?`<section class="pl"><h2>${v[0]}</h2><div class="pg">${it.map(p=>`<div class="pi"><img src="${FOTOS}${p.f}" alt="${p.n}"><div class="pt"><b>${p.n}</b><br>Ref: ${p.r}<br>Color: ${p.c}<br>Tallas: ${p.t.join(" · ")}${p.pr?`<br><strong>${fmt(p.pr)}</strong>`:""}</div></div>`).join("")}</div></section>`:""}).join("");
+const d=$("#pdfDoc");d.innerHTML=cover+sec;
+const waits=[...d.querySelectorAll("img")].map(i=>new Promise(r=>{const f=()=>{i.onerror=null;i.src=PH;r()};if(i.complete){i.naturalWidth?r():f()}else{i.addEventListener("load",r);i.addEventListener("error",f,{once:true})}}));
+await Promise.race([Promise.all(waits),new Promise(r=>setTimeout(r,8000))]);
+const t=document.title;document.title="Catalogo-INNOVA-SPORTING";toast("En el cuadro de impresión elige «Guardar como PDF» 📄");
+setTimeout(()=>{window.print();document.title=t},400);track("DescargarPDF")}
+document.addEventListener("click",e=>{if(e.target.closest("[data-pdf]")){e.preventDefault();pdf()}});
+
 addEventListener("scroll",()=>$("header").classList.toggle("sc",scrollY>60),{passive:true});
 /* ---- Arranque ---- */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.1});$$(".rev").forEach(x=>io.observe(x));
